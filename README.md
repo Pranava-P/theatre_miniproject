@@ -1,4 +1,16 @@
+LOGIN PAGE:
+<img width="1917" height="1025" alt="Screenshot 2026-12-04 131018" src="https://github.com/user-attachments/assets/c7a16b9a-dd9f-4e96-9fc2-8a953986953d" />
+SHOW BOOKING:
 <img width="1521" height="906" alt="Screenshot 2026-12-04 130856" src="https://github.com/user-attachments/assets/ed908823-f5ad-4e82-a5a3-69e3c94dd0a2" />
+
+ADD SHOW:
+<img width="1521" height="906" alt="Screenshot 2026-12-04 130856" src="https://github.com/user-attachments/assets/3a331850-b4eb-4047-8926-0e864e62a9d9" />
+
+
+ALL SHOWS:
+<img width="1917" height="993" alt="Screenshot 2026-12-04 131151" src="https://github.com/user-attachments/assets/d1950421-9ccf-4602-a76a-2c7ca1e3a990" />
+
+
 # Theatre Ticket Booking Management System
 
 Spring Boot 3 (Java 17+) • Spring Data JPA • MySQL 8 • Bootstrap 5 frontend served by Spring Boot.
