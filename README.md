@@ -1,3 +1,4 @@
+<img width="1521" height="906" alt="Screenshot 2026-12-04 130856" src="https://github.com/user-attachments/assets/ed908823-f5ad-4e82-a5a3-69e3c94dd0a2" />
 # Theatre Ticket Booking Management System
 
 Spring Boot 3 (Java 17+) • Spring Data JPA • MySQL 8 • Bootstrap 5 frontend served by Spring Boot.
